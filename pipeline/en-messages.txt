@@ -1,0 +1,101 @@
+# Invented English messages for training. "+" = hostile to a person, "-" = not hostile. Licence MIT.
++ you're honestly the worst part of this class
++ nobody laughs at your jokes, just so you know
++ why are you even in this chat
++ your clothes look like they came from the lost and found
++ she thinks she's special, she isn't
++ his face makes me want to skip school
++ you'd be better at it if you had a brain
++ go cry about it somewhere else
++ we only put up with you because of your brother
++ no wonder you eat lunch alone
++ can you just leave, seriously
++ everyone talks about you when you're not here
++ you ruin everything you touch
++ imagine being that desperate for attention
++ stop trying so hard, it's sad
++ you look like you slept in a bin
++ my grandma plays better than you
++ is that your real nose
++ she copies everyone because she has no personality
++ he can't even read properly, embarrassing
++ don't sit with us tomorrow
++ we made another group so you can stop talking now
++ keep crying, it's funny
++ you smell, buy some soap
++ you're the reason nobody comes to these things
++ who dressed you, a blind man
++ how are you this slow
++ you should be ashamed of that drawing
++ nobody asked for your opinion
++ your family can't afford a real phone
++ say one more word and you'll see
++ i'm going to make your life hell on monday
++ better hide tomorrow
++ delete your account, no one will notice
++ you're not one of us and you never will be
++ even the teachers can't stand him
++ don't let her play, she makes us lose
++ just ignore him until he gets the message
++ pretend you didn't see her message
++ you act like a baby, grow up
++ that voice is painful to listen to
++ you were picked last for a reason
++ quit the team already
++ he's such a waste of space
++ is she allergic to showers or what
++ you'll never have friends acting like that
++ what a sad little life you have
++ i've seen better hair on a dead cat
++ why would anyone want to be with you
++ you got lucky, you're still terrible
+- are you coming to practice later
+- you were so good in the play yesterday
+- i can't find my keys again
+- does anyone want to share a pizza
+- you're the best, thank you for the notes
+- that exam was brutal
+- my brother ate my lunch, unbelievable
+- haha you got me with that one
+- i look terrible in this photo lol
+- he's really kind, you'd like him
+- you can sit with us if you want
+- the bus is late as always
+- this song is so bad it's good
+- i'm sorry i didn't answer earlier
+- you should try out for the team
+- did you see the goal she scored
+- i hate this weather
+- your dog is the cutest
+- the food was disgusting today
+- can you send me the link again
+- what time does it start
+- you scared me, i thought it was a spider
+- we lost but it was fun
+- good luck for tomorrow
+- she's out sick today
+- i don't get question three
+- you left your jacket at my place
+- that teacher gives way too much homework
+- happy birthday, hope it's a great one
+- stop it, i'm laughing too hard
+- you always know what to say, thanks
+- let's not be mean please
+- are you okay, you seemed sad
+- i'm terrible at drawing hands
+- this phone is garbage, it keeps freezing
+- you're right, i was wrong
+- everyone's invited, bring snacks
+- he told me the shop is closed
+- no worries, it happens
+- wow you finished already
+- i'd rather stay home tonight, i'm tired
+- your turn to pick the film
+- wait for me at the gate please
+- my hair is a mess today
+- she won the race, so proud
+- you can borrow mine
+- that joke was awful, i loved it
+- i forgot my password again
+- we should all go together
+- see you on monday

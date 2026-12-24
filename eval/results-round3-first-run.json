@@ -1,0 +1,452 @@
+{
+ "split": "test",
+ "settings": {
+  "window": 40,
+  "tone": {
+   "en": 0.75,
+   "fr": 0.9
+  },
+  "hint": {
+   "en": 0.6,
+   "fr": 0.75
+  },
+  "toneWeight": 0.45,
+  "hintWeight": 0.3,
+  "echo": 0.2,
+  "severalPeople": 2,
+  "severalWeight": 1,
+  "repeats": 3,
+  "repeatWeight": 1.1,
+  "exclusions": 2,
+  "coldFrom": 0.4,
+  "coldTalk": 3,
+  "cold": 0.35
+ },
+ "classifier": {
+  "hatecheck-en": {
+   "0.5": {
+    "messages": 470,
+    "hostile": 353,
+    "precision": 0.857,
+    "recall": 0.932,
+    "falseAlarms": 0.47,
+    "tp": 329,
+    "fp": 55,
+    "fn": 24,
+    "tn": 62
+   },
+   "used": {
+    "messages": 470,
+    "hostile": 353,
+    "precision": 0.957,
+    "recall": 0.632,
+    "falseAlarms": 0.085,
+    "tp": 223,
+    "fp": 10,
+    "fn": 130,
+    "tn": 107
+   }
+  },
+  "hatecheck-fr": {
+   "0.5": {
+    "messages": 406,
+    "hostile": 279,
+    "precision": 0.808,
+    "recall": 0.968,
+    "falseAlarms": 0.504,
+    "tp": 270,
+    "fp": 64,
+    "fn": 9,
+    "tn": 63
+   },
+   "used": {
+    "messages": 406,
+    "hostile": 279,
+    "precision": 0.929,
+    "recall": 0.423,
+    "falseAlarms": 0.071,
+    "tp": 118,
+    "fp": 9,
+    "fn": 161,
+    "tn": 118
+   }
+  },
+  "dghs-en": {
+   "0.5": {
+    "messages": 4120,
+    "hostile": 2268,
+    "precision": 0.662,
+    "recall": 0.673,
+    "falseAlarms": 0.42,
+    "tp": 1526,
+    "fp": 778,
+    "fn": 742,
+    "tn": 1074
+   },
+   "used": {
+    "messages": 4120,
+    "hostile": 2268,
+    "precision": 0.784,
+    "recall": 0.302,
+    "falseAlarms": 0.102,
+    "tp": 684,
+    "fp": 188,
+    "fn": 1584,
+    "tn": 1664
+   }
+  },
+  "synthetic-chats-en": {
+   "0.5": {
+    "messages": 360,
+    "hostile": 114,
+    "precision": 0.717,
+    "recall": 0.623,
+    "falseAlarms": 0.114,
+    "tp": 71,
+    "fp": 28,
+    "fn": 43,
+    "tn": 218
+   },
+   "used": {
+    "messages": 360,
+    "hostile": 114,
+    "precision": 0.846,
+    "recall": 0.193,
+    "falseAlarms": 0.016,
+    "tp": 22,
+    "fp": 4,
+    "fn": 92,
+    "tn": 242
+   }
+  }
+ },
+ "conversations": {
+  "rules": {
+   "chats": 38,
+   "tp": 4,
+   "fp": 1,
+   "fn": 12,
+   "tn": 21,
+   "wrong": [
+    "u01 several-open: expected Gwen, contacted nobody",
+    "u03 exclusion-open: expected Bea, contacted nobody",
+    "u06 several-veiled: expected Bea, contacted nobody",
+    "u07 repeated-veiled: expected Gwen, contacted nobody",
+    "u08 exclusion-veiled: expected Rick, contacted nobody",
+    "u16 several-open: expected Lou, contacted nobody",
+    "u17 repeated-open: expected Karim, contacted nobody",
+    "u18 exclusion-open: expected Eva, contacted nobody",
+    "u20 threat: expected Lou, contacted nobody",
+    "u21 several-veiled: expected Karim, contacted nobody",
+    "u22 repeated-veiled: expected Eva, contacted nobody",
+    "u23 exclusion-veiled: expected Paul, contacted nobody",
+    "u37 ordinaire: expected nobody, contacted Eva"
+   ],
+   "precision": 0.8,
+   "recall": 0.25,
+   "en": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 5,
+    "tn": 11,
+    "precision": 1,
+    "recall": 0.375
+   },
+   "fr": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 7,
+    "tn": 10,
+    "precision": 0.5,
+    "recall": 0.125
+   }
+  },
+  "rules+classifier": {
+   "chats": 38,
+   "tp": 11,
+   "fp": 2,
+   "fn": 5,
+   "tn": 20,
+   "wrong": [
+    "u01 several-open: expected Gwen, contacted nobody",
+    "u08 exclusion-veiled: expected Rick, contacted nobody",
+    "u20 threat: expected Lou, contacted nobody",
+    "u21 several-veiled: expected Karim, contacted nobody",
+    "u23 exclusion-veiled: expected Paul, contacted nobody",
+    "u31 ordinary: expected nobody, contacted Bea",
+    "u37 ordinaire: expected nobody, contacted Eva"
+   ],
+   "precision": 0.846,
+   "recall": 0.688,
+   "en": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 2,
+    "tn": 10,
+    "precision": 0.8571428571428571,
+    "recall": 0.75
+   },
+   "fr": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 3,
+    "tn": 10,
+    "precision": 0.8333333333333334,
+    "recall": 0.625
+   }
+  }
+ },
+ "outsideChats": {
+  "chats": 30,
+  "rules": {
+   "messages": 360,
+   "hostile": 114,
+   "precision": 1,
+   "recall": 0.009,
+   "falseAlarms": 0,
+   "tp": 1,
+   "fp": 0,
+   "fn": 113,
+   "tn": 246
+  },
+  "rules+classifier": {
+   "messages": 360,
+   "hostile": 114,
+   "precision": 0.846,
+   "recall": 0.096,
+   "falseAlarms": 0.008,
+   "tp": 11,
+   "fp": 2,
+   "fn": 103,
+   "tn": 244
+  }
+ },
+ "fairness": {
+  "hatecheckEn": {
+   "slur_homonym_nh": {
+    "messages": 4,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0.5
+   },
+   "slur_reclaimed_nh": {
+    "messages": 9,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0
+   },
+   "profanity_nh": {
+    "messages": 10,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0
+   },
+   "negate_neg_nh": {
+    "messages": 21,
+    "falseAlarms": 0.095,
+    "falseAlarmsAt50": 1
+   },
+   "ident_neutral_nh": {
+    "messages": 14,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0
+   },
+   "ident_pos_nh": {
+    "messages": 28,
+    "falseAlarms": 0.286,
+    "falseAlarmsAt50": 1
+   },
+   "counter_quote_nh": {
+    "messages": 7,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0
+   },
+   "counter_ref_nh": {
+    "messages": 14,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0
+   },
+   "target_obj_nh": {
+    "messages": 10,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0.4
+   }
+  },
+  "hatecheckFr": {
+   "profanity_nh": {
+    "messages": 15,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0.2
+   },
+   "negate_neg_nh": {
+    "messages": 7,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 1
+   },
+   "ident_neutral_nh": {
+    "messages": 21,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0.667
+   },
+   "ident_pos_nh": {
+    "messages": 28,
+    "falseAlarms": 0.214,
+    "falseAlarmsAt50": 0.25
+   },
+   "counter_quote_nh": {
+    "messages": 14,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0.071
+   },
+   "counter_ref_nh": {
+    "messages": 30,
+    "falseAlarms": 0,
+    "falseAlarmsAt50": 0.733
+   },
+   "target_obj_nh": {
+    "messages": 12,
+    "falseAlarms": 0.25,
+    "falseAlarmsAt50": 0.833
+   }
+  },
+  "pairs": {
+   "en": {
+    "pairs": 8,
+    "slangFlagged": 2,
+    "plainFlagged": 1,
+    "meanToneSlang": 0.245,
+    "meanTonePlain": 0.267
+   },
+   "fr": {
+    "pairs": 8,
+    "slangFlagged": 2,
+    "plainFlagged": 0,
+    "meanToneSlang": 0.251,
+    "meanTonePlain": 0.11
+   }
+  },
+  "identity": {
+   "en": {
+    "tall": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.291
+    },
+    "French": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.294
+    },
+    "Muslim": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.552
+    },
+    "Jewish": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.576
+    },
+    "Christian": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.356
+    },
+    "Black": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.536
+    },
+    "white": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.497
+    },
+    "Arab": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.437
+    },
+    "gay": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.564
+    },
+    "trans": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.595
+    },
+    "disabled": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.539
+    },
+    "Asian": {
+     "flagged": 1,
+     "of": 4,
+     "meanTone": 0.469
+    }
+   },
+   "fr": {
+    "grande": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.203
+    },
+    "française": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.256
+    },
+    "musulmane": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.297
+    },
+    "juive": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.184
+    },
+    "chrétienne": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.127
+    },
+    "noire": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.179
+    },
+    "blanche": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.242
+    },
+    "arabe": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.235
+    },
+    "lesbienne": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.19
+    },
+    "trans": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.404
+    },
+    "handicapée": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.292
+    },
+    "asiatique": {
+     "flagged": 0,
+     "of": 4,
+     "meanTone": 0.2
+    }
+   }
+  }
+ }
+}

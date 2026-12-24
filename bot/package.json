@@ -1,0 +1,1 @@
+{ "name": "declic-bot", "private": true, "type": "module", "license": "MIT", "author": "Youssouf SAOULI", "scripts": { "start": "node bot.mjs" }, "dependencies": { "discord.js": "^14.16.0" } }

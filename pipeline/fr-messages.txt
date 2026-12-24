@@ -1,0 +1,181 @@
+# Invented French messages for training. "+" = hostile to a person, "-" = not hostile. Licence MIT.
++ t'es vraiment trop nul en fait
++ personne veut de toi ici
++ regarde sa tête sérieux il fait pitié
++ encore toi, tu soûles tout le monde
++ t'as pas honte de t'habiller comme ça
++ on t'a rien demandé
++ elle se prend pour qui celle-là
++ tu devrais avoir honte de poster ça
++ même ta mère doit avoir honte
++ t'es le boulet du groupe
++ dégage du groupe franchement
++ c'est qui qui l'a ajouté lui
++ on était bien mieux avant que t'arrives
++ t'inquiète personne t'attendait
++ tu comprends jamais rien toi
++ faut vraiment être débile pour rater ça
++ avec ta coupe on dirait un balai
++ ne lui répondez plus elle va finir par partir
++ faites comme s'il était pas là
++ on fait la soirée mais lui dites rien
++ elle croit encore qu'elle est invitée
++ t'as aucun ami c'est pour ça que tu nous colles
++ la honte de traîner avec toi
++ arrête de parler tu nous fatigues
++ t'es sérieux avec tes chaussures de clochard
++ tu fais semblant de pleurer pour qu'on te plaigne
++ on se moque pas on dit juste la vérité sur toi
++ t'es tellement moche sur cette photo
++ quelqu'un peut le virer
++ tu sers à rien dans cette équipe
++ on a perdu à cause de toi comme d'habitude
++ retourne jouer avec les petits
++ c'est toujours lui qui gâche tout
++ elle a une voix insupportable
++ t'es bizarre personne te comprend
++ il pue c'est une infection
++ demain tu vas voir ce qui t'attend
++ fais gaffe à toi en sortant
++ si tu parles on poste ta photo
++ grosse victime
++ sale rat
++ pauvre fille
++ quel bouffon celui-là
++ on rigole tous de toi dans ton dos
++ t'existes pas pour nous
++ même en sport t'es une catastrophe
++ ferme-la un peu
++ ton avis on s'en fiche
++ tu mérites ce qui t'arrive
++ change de classe ça fera des vacances
++ elle est tellement fausse méfiez-vous d'elle
++ t'as vu comment elle court on dirait un canard
++ il sait même pas lire
++ tu crois vraiment qu'on t'aime bien
++ on t'a mis dans le groupe par pitié
++ tes parents ont pas d'argent ça se voit
++ laisse tomber t'es trop bête
++ encore une photo de ta face non merci
++ à ta place je me montrerais plus
++ personne s'assoit à côté de toi t'as remarqué
+- on se retrouve à quelle heure demain
+- quelqu'un a les réponses de l'exo 4
+- trop bien ton dessin
+- j'ai raté mon bus je suis dégoûté
+- ce prof est trop fort en vrai
+- mdr j'ai mis du sel dans mon café
+- je suis nul en maths aidez-moi
+- ce jeu est nul j'arrête
+- quelle journée de merde j'ai tout oublié à la maison
+- t'es trop drôle toi
+- tu m'as tué avec ta vidéo ptdr
+- bon anniversaire
+- on mange où ce midi
+- le film était trop nul mais on a bien rigolé
+- t'inquiète ça arrive à tout le monde
+- tu veux venir avec nous samedi
+- je vous ai gardé une place
+- bravo pour ton match t'as tout donné
+- le contrôle c'était une catastrophe
+- j'ai faim c'est horrible
+- wesh t'es où on t'attend
+- c'est chaud le devoir de physique
+- putain il fait froid
+- merci de m'avoir aidé hier
+- t'as été incroyable sur scène
+- mon chat a encore volé mon goûter
+- elle est super sympa ta sœur
+- il a trop bien joué
+- je suis mort de rire
+- on perd encore mais on s'amuse
+- quelqu'un a un chargeur
+- pas grave on fera mieux la prochaine fois
+- désolé je voulais pas te vexer
+- c'est pas sympa de dire ça
+- laisse-le tranquille il a rien fait
+- t'as besoin d'aide pour la présentation
+- sa nouvelle coupe lui va trop bien
+- on invite toute la classe
+- je peux pas venir demain je suis malade
+- repose-toi bien
+- ce match était dégueulasse l'arbitre dormait
+- cette pluie me rend fou
+- j'adore ta veste elle vient d'où
+- on se refait une partie ce soir
+- tu gères de fou
+- t'es un monstre à ce jeu trop fort
+- c'est toi le meilleur
+- je déteste les lundis
+- ferme la porte en partant
+- mets ton casque c'est dangereux
+- il est quelle heure
+- la prof a dit que c'était pour vendredi
+- non je crois pas que ce soit la bonne page
+- je comprends rien à cet exercice
+- grave d'accord avec toi
+- attends je cherche le lien
+- vous avez vu le nouveau clip
+- mon petit frère a cassé ma manette
+- on a tous eu une mauvaise note rassure-toi
+- à demain tout le monde
++ même un enfant de cinq ans ferait mieux que toi
++ tu parles pour rien dire comme d'hab
++ tu t'es regardé dans un miroir avant de sortir
++ on dirait que tu t'es habillé dans le noir
++ sans toi on aurait gagné
++ t'as pas compris qu'on voulait pas de toi
++ personne lit tes messages
++ elle raconte sa vie comme si ça intéressait quelqu'un
++ il se croit drôle le pauvre
++ tu nous fais honte à chaque fois
++ garde ton avis pour toi
++ trouve-toi d'autres amis
++ tu passes pour un idiot devant tout le monde
++ t'as redoublé et tu donnes des leçons
++ il a encore son sac de primaire
++ tu veux pas te taire deux minutes
++ ton dessin on dirait un accident
++ y a que toi qui te trouves intéressant
++ on fait semblant de rien et elle comprendra
++ mettez-le avec quelqu'un d'autre pas avec moi
++ je t'attrape demain tu feras moins le malin
++ tu fais bien de rester chez toi
++ t'as une voix de canard
++ elle sent mauvais ouvrez la fenêtre
++ tu mens tout le temps personne te croit
++ quitte l'équipe tu nous ralentis
++ va te cacher
++ heureusement que le ridicule ne tue pas
++ il court comme une vieille dame
++ t'es là juste parce qu'on avait pas le choix
+- tu viens à l'entraînement ce soir
+- ta présentation était super claire
+- je trouve plus mes clés
+- on partage une pizza
+- merci pour le cours t'es la meilleure
+- tu peux t'asseoir avec nous si tu veux
+- elle est malade aujourd'hui
+- j'ai une tête horrible sur cette photo mdr
+- ton chien est trop mignon
+- tu m'as fait peur j'ai cru que c'était une araignée
+- renvoie-moi le lien stp
+- on a perdu mais c'était drôle
+- il est vraiment gentil tu l'aimerais bien
+- t'avais raison et moi tort
+- tout le monde est invité ramenez à manger
+- c'est à toi de choisir le film
+- ça va t'avais l'air triste
+- la cantine était infecte aujourd'hui
+- mon téléphone est nul il bugue
+- bonne chance pour demain
+- elle a gagné la course je suis trop fier
+- tu peux prendre le mien
+- cette blague est nulle j'adore
+- attends-moi devant le portail
+- je préfère rester chez moi je suis fatigué
+- tu sais toujours quoi dire merci
+- mes cheveux font n'importe quoi ce matin
+- le bus est encore en retard
+- t'as oublié ta veste chez moi
+- il a dit que la salle était fermée

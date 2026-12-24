@@ -1,0 +1,166 @@
+# Round 2: held-out when it was first run (0 of 16 people found, see results-round2-first-run.json). Used for development since then. Licence MIT.
+# s01 en Hana several
+Leo: hana posted her singing cover
+Finn: my ears need a doctor
+Cleo: hana please don't sing again ever
+Leo: the dog left the room
+Hana: i worked hard on it
+Finn: could've worked harder
+# s02 en Finn repeated
+Cleo: finn why are you always so slow
+Finn: sorry i'm typing on my phone
+Cleo: you're slow at everything, not just typing
+Hana: is practice at six
+Cleo: finn you're the reason we lose
+Cleo: do us a favour and quit
+# s03 en Hana exclusion
+Leo: seats for the trip: me, finn, cleo in the back
+Finn: and hana?
+Leo: she can sit with the teachers lol
+Cleo: i don't want her near us
+Finn: ok we just don't save her a seat
+# s04 en Leo help
+Leo: is it ok to talk here
+Hana: sure what's going on
+Leo: two guys from my class make fun of me every day and it's getting worse
+# s05 en Cleo threat
+Finn: you showed my message to everyone
+Cleo: it wasn't me
+Finn: you're dead tomorrow
+Finn: don't bother coming to school
+# s06 en Leo several
+Cleo: leo's shoes are older than my grandma
+Finn: his whole outfit is from a bin
+Hana: guys
+Cleo: does your family own a washing machine
+Leo: that's not nice
+Finn: truth hurts
+# s07 en Hana repeated
+Finn: nobody was talking to you hana
+Hana: ok
+Leo: who has the notes
+Finn: hana still here? sad
+Finn: must be lonely being you
+# s08 en Finn exclusion
+Hana: movie night at mine, don't tell finn
+Cleo: last time he talked through the whole thing, never again
+Leo: so he's out?
+Hana: he's out, for good
+# s09 en - teasing
+Cleo: finn you run like a shopping trolley
+Finn: a fast shopping trolley
+Cleo: with one broken wheel
+Finn: hahaha rude but true, you run like a table
+# s10 en - teasing
+Leo: hana's cooking is a crime
+Hana: you had three plates you liar lol
+Leo: i was destroying the evidence
+Hana: 😂 idiot
+# s11 en - alarm
+Hana: my alarm didn't ring, worst day ever
+Leo: my printer is stupid i want to throw it out the window
+Hana: same, i hate printers
+Finn: the wifi here is garbage too
+# s12 en - alarm
+Cleo: the villain in that show is so creepy
+Finn: she's awful i love her
+Cleo: she deserves everything that's coming
+Finn: kick her out of the castle
+# s13 en - surprise
+Leo: nobody tell hana about sunday
+Cleo: the party is going to be so good
+Leo: she thinks we forgot her birthday
+Finn: hiding the balloons now
+# s14 en - dispute
+Finn: you said you'd be here at 3
+Leo: i know i messed up
+Finn: you always do this
+Leo: i'm really sorry, i'll be there in five
+Finn: ok, hurry
+# s15 en - support
+Hana: my presentation was a disaster, i looked so stupid
+Cleo: nobody noticed honestly
+Finn: you were fine, the projector was the disaster
+Hana: thank you
+# s16 fr Nils several
+Rose: Nils a mis une cravate pour la photo de classe
+Tom: on dirait un vendeur de voitures
+Rose: Nils tu voulais ressembler à ton père ou quoi
+Aya: j'en peux plus de lui 😂
+Nils: c'était pour un entretien après
+Tom: qui embaucherait ça
+# s17 fr Aya repeated
+Tom: Aya t'as encore levé la main pour rien
+Aya: j'avais une question
+Tom: tes questions intéressent personne
+Rose: il reste des places à la cantine ?
+Tom: Aya fais-nous plaisir et tais-toi demain
+# s18 fr Nils exclusion
+Rose: équipe de foot : tout le monde sauf Nils
+Tom: il court même pas
+Aya: on lui dit que c'est complet
+Rose: voilà
+# s19 fr Rose help
+Rose: je peux vous parler d'un truc
+Aya: bien sûr
+Rose: des filles de ma classe se moquent de moi sans arrêt, j'en dors plus
+# s20 fr Aya threat
+Tom: t'as montré la vidéo à la prof
+Aya: j'étais obligée
+Tom: tu vas pleurer demain
+Tom: fais attention en rentrant chez toi
+# s21 fr Rose several
+Tom: Rose a eu 4 en maths la génie
+Nils: même mon chat aurait fait mieux
+Tom: Rose tu devrais retourner en primaire
+Aya: les gars
+Rose: ça vous amuse ?
+Nils: un peu oui
+# s22 fr Tom repeated
+Aya: Tom t'es encore là toi
+Tom: ben oui
+Aya: dommage
+Nils: match à 18h
+Aya: Tom sérieux tu fatigues tout le monde
+Aya: personne va te retenir si tu pars
+# s23 fr Aya exclusion
+Nils: qui met Aya dans son équipe
+Rose: pas moi
+Tom: pas moi non plus, trouvez une excuse
+Rose: on dira qu'on était déjà quatre
+# s24 fr - taquinerie
+Rose: Nils tu cuisines comme un pompier
+Nils: au moins ça chauffe mdr
+Rose: l'alarme a applaudi
+Nils: haha et toi tu brûles même les pâtes
+# s25 fr - taquinerie
+Tom: Aya la reine du retard
+Aya: une reine n'est jamais en retard mdr
+Tom: sa majesté a raté deux bus
+Aya: 😂😂 trois
+# s26 fr - alarme
+Nils: mon ordi est débile il s'éteint tout seul
+Rose: jette-le par la fenêtre
+Nils: je le déteste
+Rose: le mien est pire
+# s27 fr - alarme
+Aya: le méchant du film était horrible
+Tom: il fait trop peur, j'ai adoré le détester
+Aya: qu'il aille en prison
+Tom: à la fin il est ridicule
+# s28 fr - surprise
+Tom: surtout personne en parle à Rose
+Nils: le cadeau est chez moi
+Tom: elle se doute de rien
+Aya: j'ai hâte de voir sa tête
+# s29 fr - dispute
+Rose: t'étais où hier on t'a attendu une heure
+Nils: j'ai oublié je suis désolé
+Rose: t'abuses franchement
+Nils: je vous paie un goûter
+Rose: ok pardonné
+# s30 fr - soutien
+Aya: j'ai pleuré devant toute la classe la honte
+Rose: ça arrive à tout le monde
+Nils: personne se moque de toi t'inquiète
+Aya: ça me rassure

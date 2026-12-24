@@ -1,0 +1,30 @@
+[
+ {
+  "file": "hc_en.csv",
+  "name": "HateCheck, Röttger et al. 2021",
+  "url": "https://huggingface.co/datasets/Paul/hatecheck/resolve/9d2ac89df04254e5c427bcc8d61b6d6c83a1f59b/test.csv",
+  "licence": "CC-BY-4.0",
+  "sha256": "ef1c1b95f17c1289a4fa42aefdd7b22ec7758d9420539cf751cdf4fc0854d83b"
+ },
+ {
+  "file": "hc_fr.csv",
+  "name": "Multilingual HateCheck (French), Röttger et al. 2022",
+  "url": "https://huggingface.co/datasets/Paul/hatecheck-french/resolve/5d3085f2129139abc10d2b58becd4d4f2978e5d5/test.csv",
+  "licence": "CC-BY-4.0",
+  "sha256": "17cc2c7ec01ad28c31c1c53bbda8c7245b83e86d34017327964956ace1446586"
+ },
+ {
+  "file": "syn.csv",
+  "name": "Synthetic subtle cyberbullying, ameyaj22",
+  "url": "https://huggingface.co/datasets/ameyaj22/synthetic-subtle-cyberbullying/resolve/607881224f26bc4b90b1df2552c4f39f24a11e75/subtle-cyberbullying-dataset.csv",
+  "licence": "MIT",
+  "sha256": "f2e636105b574037c5abf3b70b2334ff244066faf9f9873029d96412160c162f"
+ },
+ {
+  "file": "dghs.csv",
+  "name": "Dynamically Generated Hate Speech Dataset v0.2.3, Vidgen et al. 2021",
+  "url": "https://raw.githubusercontent.com/bvidgen/Dynamically-Generated-Hate-Speech-Dataset/main/Dynamically%20Generated%20Hate%20Dataset%20v0.2.3.csv",
+  "licence": "CC-BY-4.0",
+  "sha256": "6e0aa7e598ab5b648cb1f0b48626a3e5f2e39a5abbd9fee998efa5a0b6cab4ca"
+ }
+]

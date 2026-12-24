@@ -1,0 +1,38 @@
+{
+ "note": "The version from before the slang work, run on the round 4 sets.",
+ "slang": {
+  "all": {
+   "friendly": 48,
+   "falseAlarms": 3,
+   "hostile": 48,
+   "missed": 38
+  },
+  "fr": {
+   "friendly": 24,
+   "falseAlarms": 2,
+   "hostile": 24,
+   "missed": 19
+  },
+  "en": {
+   "friendly": 24,
+   "falseAlarms": 1,
+   "hostile": 24,
+   "missed": 19
+  }
+ },
+ "conversations": {
+  "chats": 32,
+  "tp": 12,
+  "fp": 0,
+  "fn": 4,
+  "tn": 16,
+  "wrong": [
+   "v02 repeated: expected Rayan, contacted nobody",
+   "v06 help: expected Rayan, contacted nobody",
+   "v08 exclusion: expected Rayan, contacted nobody",
+   "v17 several: expected Theo, contacted nobody"
+  ],
+  "precision": 1,
+  "recall": 0.75
+ }
+}

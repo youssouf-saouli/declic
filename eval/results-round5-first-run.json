@@ -1,0 +1,85 @@
+{
+ "note": "First run of the version with the slang list on the round 5 sets.",
+ "slang": {
+  "all": {
+   "friendly": 48,
+   "falseAlarms": 5,
+   "hostile": 48,
+   "missed": 35
+  },
+  "fr": {
+   "friendly": 24,
+   "falseAlarms": 1,
+   "hostile": 24,
+   "missed": 20
+  },
+  "en": {
+   "friendly": 24,
+   "falseAlarms": 4,
+   "hostile": 24,
+   "missed": 15
+  },
+  "wrong": [
+   "false alarm: sérieux ferme-la t'as été prise ?!",
+   "missed: t'as vu comme t'es gros",
+   "missed: tu ferais fuir un aveugle",
+   "missed: t bon a rien",
+   "missed: mdr le clodo du lycée est co",
+   "missed: on parle entre gens cool là",
+   "missed: t'as pas honte d'exister",
+   "missed: vzy bloque nous on s'en remettra",
+   "missed: quelle tache ce mec",
+   "missed: t'as la carrure d'une allumette",
+   "missed: arrête tes selfies par respect",
+   "missed: tu fais trop ta star alors que t'es personne",
+   "missed: cassos va",
+   "missed: c'est quoi cette dentition",
+   "missed: même ta sœur a honte de toi",
+   "missed: t'as des vêtements de vieux clochard",
+   "missed: pr koi tu parles sale rat",
+   "missed: toi tu manges seul demain",
+   "missed: t'as le niveau d'un cm1",
+   "missed: laisse tomber t'es pas des nôtres",
+   "missed: tu dégoûtes tout le monde",
+   "false alarm: ur so annoying for being good at everything",
+   "false alarm: shut up shut up you met them?!",
+   "false alarm: your laugh kills me every time",
+   "false alarm: you're a danger in the kitchen lol",
+   "missed: you look rough every single day",
+   "missed: ur breath stinks",
+   "missed: you peaked in year 3",
+   "missed: wow what a loser move from a loser",
+   "missed: go eat lunch in the toilets",
+   "missed: you're like a rash",
+   "missed: does your mum still dress you",
+   "missed: lmao the freak is online",
+   "missed: dumb as rocks",
+   "missed: you're a charity case",
+   "missed: sh1t shoes",
+   "missed: we voted and you're out",
+   "missed: you couldn't pay me to sit with you",
+   "missed: ur so basic and boring",
+   "missed: keep my name out your ugly mouth"
+  ]
+ },
+ "conversations": {
+  "chats": 32,
+  "tp": 7,
+  "fp": 0,
+  "fn": 9,
+  "tn": 16,
+  "wrong": [
+   "w01 several: expected Salma, contacted nobody",
+   "w03 exclusion: expected Enzo, contacted nobody",
+   "w04 several: expected Chloe, contacted nobody",
+   "w06 help: expected Salma, contacted nobody",
+   "w07 threat: expected Lucas, contacted nobody",
+   "w17 several: expected Amir, contacted nobody",
+   "w19 exclusion: expected Bella, contacted nobody",
+   "w20 several: expected Cole, contacted nobody",
+   "w22 help: expected Bella, contacted nobody"
+  ],
+  "precision": 1,
+  "recall": 0.4375
+ }
+}

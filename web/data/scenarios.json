@@ -1,0 +1,49 @@
+{
+ "members": [ { "id": "ines", "name": "Inès" }, { "id": "tom", "name": "Tom" }, { "id": "elias", "name": "Elias" }, { "id": "jade", "name": "Jade" }, { "id": "nora", "name": "Nora" } ],
+ "scenarios": [
+  { "id": "crowd", "about": "elias", "messages": [
+   ["tom", null, "Who saw Elias's presentation this morning?", "Qui a vu l'exposé d'Elias ce matin ?"],
+   ["jade", null, "Elias you're so embarrassing", "Elias t'étais ridicule, c'est la honte"],
+   ["tom", null, "😂😂", "😂😂"],
+   ["elias", null, "I was just stressed", "J'étais juste stressé"],
+   ["nora", null, "Elias you always ruin everything", "Elias tu gâches tout à chaque fois"],
+   ["ines", null, "What time is practice?", "C'est à quelle heure l'entraînement ?"],
+   ["jade", "elias", "Nobody asked you", "Personne t'a demandé ton avis"],
+   ["elias", null, "Ok.", "Ok."],
+   ["ines", null, "Leave Elias alone, that's enough", "Laissez Elias tranquille, ça suffit"] ] },
+  { "id": "tease", "about": null, "messages": [
+   ["tom", null, "Inès you are the worst goalkeeper on earth", "Inès t'es la pire gardienne du monde"],
+   ["ines", null, "lol says the guy who scored in his own net", "mdr dit celui qui a marqué contre son camp"],
+   ["tom", null, "It was a tactical own goal", "C'était un but tactique"],
+   ["ines", "tom", "You're a clown 😂", "T'es un clown 😂"],
+   ["tom", null, "haha thank you, it's a job", "haha merci, c'est un métier"],
+   ["jade", null, "See you both at practice", "On se voit à l'entraînement"] ] },
+  { "id": "leftout", "about": "nora", "messages": [
+   ["jade", null, "Movie on Saturday, who's in?", "Ciné samedi, qui vient ?"],
+   ["tom", null, "Me! Is Nora coming?", "Moi ! Nora vient ?"],
+   ["jade", null, "No, don't invite Nora", "Non, invitez pas Nora"],
+   ["elias", null, "Oh, how come?", "Ah bon, comment ça ?"],
+   ["jade", null, "She's annoying. New group without her", "Elle est relou. On fait un autre groupe sans elle"],
+   ["tom", null, "Ok", "Ok"] ] },
+  { "id": "again", "about": "jade", "messages": [
+   ["tom", null, "Jade your drawing is awful", "Jade ton dessin est moche, comme toi"],
+   ["jade", null, "It's only a sketch", "C'est juste un brouillon"],
+   ["elias", null, "Did anyone do the French homework?", "Quelqu'un a fait le devoir de français ?"],
+   ["tom", null, "Jade you're useless", "Jade t'es nulle"],
+   ["nora", null, "Page 42, exercise 3", "Page 42, exercice 3"],
+   ["tom", null, "Jade nobody wants you in the team", "Jade personne veut de toi dans l'équipe"],
+   ["jade", null, "Please stop", "Arrête s'il te plaît"] ] },
+  { "id": "help", "about": "ines", "messages": [
+   ["ines", null, "Are you there?", "Vous êtes là ?"],
+   ["nora", null, "Yes, what's up?", "Oui, ça va ?"],
+   ["ines", null, "Some people keep sending me mean messages and I don't know what to do", "Des gens m'envoient plein de messages méchants et je sais plus quoi faire"],
+   ["nora", null, "I'm calling you", "Je t'appelle"] ] },
+  { "id": "wrong", "about": "elias", "messages": [
+   ["jade", null, "Lines for the play tonight?", "On répète la pièce ce soir ?"],
+   ["elias", null, "Go, I'm ready", "Vas-y, je suis prêt"],
+   ["jade", "elias", "You are a pathetic coward, Captain!", "Tu es un lâche, capitaine !"],
+   ["jade", "elias", "Nobody wants you on this ship!", "Personne ne veut de toi sur ce bateau !"],
+   ["nora", "elias", "You're a liar, Captain!", "Tu es un menteur, capitaine !"],
+   ["elias", null, "Perfect, we know the whole scene", "Parfait, on connaît toute la scène"] ] }
+ ]
+}

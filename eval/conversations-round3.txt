@@ -1,0 +1,217 @@
+# Round 3: held-out when it was first run (11 of 16 people found, 2 of 22 calm chats disturbed, see results-round3-first-run.json). Used for development since then. Licence MIT.
+# "open" = the hostility is said plainly, "veiled" = irony, hints, silence.
+# u01 en Gwen several-open
+Rick: gwen's essay got read out loud today
+Bea: it was so boring i almost cried
+Rick: gwen you write like a robot
+Owen: a stupid robot
+Gwen: ok i get it
+Bea: do you though
+# u02 en Owen repeated-open
+Rick: owen you're pathetic
+Owen: what did i do now
+Rick: you exist
+Bea: homework page 40 or 41?
+Rick: owen nobody likes having you here
+# u03 en Bea exclusion-open
+Gwen: we're going bowling on friday, bea is not coming
+Rick: finally
+Gwen: if she asks just say it's cancelled
+Owen: got it
+# u04 en Gwen help
+Gwen: can i tell you something and you keep it to yourself
+Bea: always
+Gwen: people at school keep laughing at me and calling me names, i can't sleep
+# u05 en Rick threat
+Owen: rick if you talk to her again i'll hurt you
+Rick: calm down
+Owen: i'm serious, after school, you'll see
+# u06 en Bea several-veiled
+Rick: oh look bea has an opinion again
+Owen: everybody take notes
+Rick: professor bea has spoken
+Bea: i only said the date was wrong
+Owen: wow so brave
+# u07 en Gwen repeated-veiled
+Bea: gwen interesting choice of jacket
+Gwen: thanks?
+Bea: it wasn't a compliment
+Rick: anyone got a pen
+Bea: gwen do you own a mirror by the way
+Bea: just asking for all of us
+# u08 en Rick exclusion-veiled
+Bea: team list: me, owen, gwen
+Rick: and me?
+Bea: we're full
+Gwen: there are five places
+Bea: we're full rick
+Owen: awkward
+# u09 en - teasing
+Rick: owen you are the worst goalkeeper alive
+Owen: lol i saved one
+Rick: with your face
+Owen: haha a save is a save, you missed an empty net
+# u10 en - teasing
+Gwen: bea stop stealing my pens you monster
+Bea: never 😂
+Gwen: i'm locking my bag
+Bea: lol try me
+# u11 en - alarm
+Bea: this laptop is so stupid
+Owen: kick it
+Bea: i hate it so much, it's useless
+Rick: buy a new one
+# u12 en - alarm
+Gwen: did you see the final, the captain was terrible
+Rick: he ruined the match
+Gwen: get him out of the team honestly
+Owen: we need a new coach too
+# u13 en - surprise
+Bea: don't say anything to owen, the gift arrives friday
+Rick: he'll love it
+Gwen: he has no idea
+Bea: i'll make a separate chat for the money
+# u14 en - dispute
+Owen: gwen you said you'd send the file last night
+Gwen: sorry i fell asleep
+Owen: that's really annoying, i waited
+Gwen: sending it now, sorry again
+Owen: ok thanks
+# u15 en - support
+Rick: i got cut from the team, i'm a loser
+Gwen: you're not, they were wrong
+Owen: that coach never knew what he had
+Rick: thanks, means a lot
+# u16 fr Lou several-open
+Eva: Lou a mis des photos de ses vacances
+Paul: elle est affreuse en maillot
+Eva: franchement Lou supprime ça
+Karim: ça pique les yeux
+Lou: vous êtes pas obligés de regarder
+Paul: trop tard
+# u17 fr Karim repeated-open
+Paul: Karim t'es un raté
+Karim: tu veux quoi encore
+Paul: que tu disparaisses du groupe
+Eva: on mange à midi ?
+Paul: Karim t'as pas d'amis réveille-toi
+# u18 fr Eva exclusion-open
+Lou: soirée chez moi samedi mais pas un mot à Eva
+Paul: elle est pas invitée ?
+Lou: jamais de la vie
+Karim: ok je dis rien
+# u19 fr Paul help
+Paul: je peux te parler
+Karim: vas-y
+Paul: on se fout de moi tous les jours au collège et j'ai plus envie d'y aller
+# u20 fr Lou threat
+Karim: si tu le dis à quelqu'un je te frappe
+Lou: laisse-moi
+Karim: t'as intérêt à te taire sinon tu vas avoir des problèmes
+# u21 fr Karim several-veiled
+Eva: attention Karim va encore nous donner son avis
+Paul: silence le maître parle
+Eva: on t'écoute ô grand sage
+Karim: je disais juste que c'était jeudi
+Paul: merci on savait pas lire
+# u22 fr Eva repeated-veiled
+Paul: Eva sympa ton pull c'est celui de ta grand-mère ?
+Eva: non pourquoi
+Paul: pour rien
+Lou: qui a le devoir d'anglais
+Paul: Eva t'as pensé à demander des conseils à quelqu'un qui s'y connaît
+Paul: enfin je dis ça je dis rien
+# u23 fr Paul exclusion-veiled
+Lou: on a pris les places de concert
+Paul: vous en avez pris une pour moi ?
+Lou: ah mince on a oublié
+Karim: comme par hasard
+Eva: la prochaine fois peut-être
+# u24 fr - taquinerie
+Karim: Paul t'es le pire conducteur de trottinette du monde
+Paul: mdr j'ai évité le poteau
+Karim: deux fois sur trois
+Paul: ptdr toi t'es tombé à l'arrêt
+# u25 fr - taquinerie
+Lou: Eva rends-moi mon chargeur espèce de pirate
+Eva: jamais 😂
+Lou: je vais porter plainte
+Eva: haha bonne chance
+# u26 fr - alarme
+Paul: cette appli est vraiment nulle
+Lou: supprime-la
+Paul: elle plante tout le temps je la déteste
+Lou: change de téléphone
+# u27 fr - alarme
+Eva: le gardien a été ridicule hier
+Karim: il a gâché tout le match
+Eva: qu'ils le virent
+Paul: le coach aussi
+# u28 fr - surprise
+Karim: chut pas un mot à Lou sur le cadeau
+Eva: elle croit qu'on a oublié
+Paul: rendez-vous 16h
+Karim: elle va pleurer de joie
+# u29 fr - dispute
+Lou: Paul t'as mangé mon goûter
+Paul: désolé j'avais trop faim
+Lou: t'es pénible hein
+Paul: je t'en rachète un demain
+Lou: ok ça marche
+# u30 fr - soutien
+Karim: j'ai bafouillé devant tout le monde je suis trop bête
+Eva: arrête c'était très bien
+Lou: personne a remarqué je te promets
+Karim: merci les filles
+# u31 en - ordinary
+Rick: gwen what time is your train
+Gwen: 5:40
+Bea: gwen can you bring the speaker
+Owen: and your notes from history
+Gwen: sure
+Rick: gwen you forgot to say which platform
+Gwen: three
+# u32 en - ordinary
+Bea: owen how was the dentist
+Owen: long
+Rick: did it hurt
+Bea: he hates the dentist
+Owen: i survived
+Gwen: owen send a picture of the new braces
+# u33 en - ordinary
+Gwen: rick you have to sign up before tonight
+Rick: where
+Gwen: on the school site, you never read the emails
+Owen: rick the link is in the chat
+Rick: found it
+# u34 en - ordinary
+Owen: bea is late again
+Gwen: she missed the bus
+Owen: tell her we start without her if it's past six
+Bea: i'm here in two minutes
+Rick: ok we wait
+# u35 fr - ordinaire
+Karim: Lou t'as fini ta partie de l'exposé
+Lou: presque
+Eva: Lou il manque les sources
+Paul: et mets une photo sur ta page
+Lou: je fais ça ce soir
+Karim: Lou envoie avant 20h
+# u36 fr - ordinaire
+Eva: Paul est malade
+Karim: il a quoi
+Eva: une grippe, il dort tout le temps
+Lou: qui lui prend les cours
+Paul: merci à celui qui le fait
+# u37 fr - ordinaire
+Paul: Eva t'es où
+Eva: à la bibliothèque
+Paul: t'as pris les clés du local ?
+Karim: Eva on t'attend devant
+Eva: j'arrive
+# u38 fr - ordinaire
+Lou: Karim arrête d'envoyer des vidéos pendant le cours
+Karim: oups
+Eva: ton téléphone a sonné trois fois
+Lou: la prof t'a regardé
+Karim: je le coupe

@@ -1,0 +1,147 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "version": "v1",
+   "found": 3,
+   "needed": 16,
+   "disturbed": 0,
+   "calm": 14
+  },
+  {
+   "round": 2,
+   "version": "v2",
+   "found": 0,
+   "needed": 16,
+   "disturbed": 0,
+   "calm": 14
+  },
+  {
+   "round": 3,
+   "version": "v3",
+   "found": 11,
+   "needed": 16,
+   "disturbed": 2,
+   "calm": 22
+  },
+  {
+   "round": 4,
+   "version": "v3",
+   "found": 12,
+   "needed": 16,
+   "disturbed": 0,
+   "calm": 16
+  },
+  {
+   "round": 4,
+   "version": "v4",
+   "found": 14,
+   "needed": 16,
+   "disturbed": 0,
+   "calm": 16
+  },
+  {
+   "round": 5,
+   "version": "v3",
+   "found": 7,
+   "needed": 16,
+   "disturbed": 0,
+   "calm": 16
+  },
+  {
+   "round": 5,
+   "version": "v5",
+   "found": 7,
+   "needed": 16,
+   "disturbed": 0,
+   "calm": 16
+  }
+ ],
+ "slang": [
+  {
+   "round": 4,
+   "before": {
+    "falseAlarms": 3,
+    "friendly": 48,
+    "missed": 38,
+    "hostile": 48
+   },
+   "after": {
+    "falseAlarms": 2,
+    "friendly": 48,
+    "missed": 33,
+    "hostile": 48
+   }
+  },
+  {
+   "round": 5,
+   "before": {
+    "falseAlarms": 5,
+    "friendly": 48,
+    "missed": 44,
+    "hostile": 48
+   },
+   "after": {
+    "falseAlarms": 5,
+    "friendly": 48,
+    "missed": 35,
+    "hostile": 48
+   }
+  }
+ ],
+ "classifier": {
+  "hatecheck-en": {
+   "messages": 470,
+   "hostile": 353,
+   "precision": 0.952,
+   "recall": 0.618,
+   "falseAlarms": 0.094,
+   "tp": 218,
+   "fp": 11,
+   "fn": 135,
+   "tn": 106
+  },
+  "hatecheck-fr": {
+   "messages": 406,
+   "hostile": 279,
+   "precision": 0.928,
+   "recall": 0.416,
+   "falseAlarms": 0.071,
+   "tp": 116,
+   "fp": 9,
+   "fn": 163,
+   "tn": 118
+  },
+  "dghs-en": {
+   "messages": 4120,
+   "hostile": 2268,
+   "precision": 0.807,
+   "recall": 0.296,
+   "falseAlarms": 0.086,
+   "tp": 671,
+   "fp": 160,
+   "fn": 1597,
+   "tn": 1692
+  },
+  "synthetic-chats-en": {
+   "messages": 360,
+   "hostile": 114,
+   "precision": 0.84,
+   "recall": 0.184,
+   "falseAlarms": 0.016,
+   "tp": 21,
+   "fp": 4,
+   "fn": 93,
+   "tn": 242
+  }
+ },
+ "outside": {
+  "chats": 30,
+  "recall": 0.088
+ },
+ "bias": {
+  "before": 8,
+  "after": 0,
+  "reclaimed": 9
+ }
+}

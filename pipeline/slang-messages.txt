@@ -1,0 +1,117 @@
+# Invented slang messages for training. "ok" = friendly, "bad" = hostile. Licence MIT.
+fr bad t'as une tête de poulpe
+fr bad t'as le charisme d'une huître
+fr bad on dirait un épouvantail avec ce jean
+fr bad tu ressembles à rien aujourd'hui
+fr bad t'es le genre de gars qu'on oublie d'inviter
+fr bad gros lourd va
+fr bad sale fouine arrête de regarder
+fr bad ferme bien ton clapet
+fr bad t'es un suceur de profs
+fr bad change de trottoir quand tu nous vois
+fr bad t'es bon qu'à redoubler
+fr bad on t'a déjà dit de pas nous parler
+fr bad t'es même pas drôle mon pauvre
+fr bad vire ton compte personne regarde
+fr bad t'as que des potes imaginaires
+fr bad arrête de nous coller comme un chien
+fr bad tout le collège se fout de toi
+fr bad t'es la honte de la classe
+fr bad tu sers à rien même en gardien
+fr bad mets un sac sur ta tête
+fr bad laisse les grands parler gamin
+fr bad on veut pas de tes messages
+fr bad t'es un boulet de compétition
+fr bad ta voix me donne mal au crâne
+fr bad tu mérites pas d'être dans l'équipe
+fr bad quel sketch cette meuf
+fr bad il se prend pour un caïd ce nain
+fr bad lâche l'affaire t'es ridicule
+fr bad même les profs t'évitent
+fr bad retourne en maternelle
+fr bad t'as un cerveau de poisson rouge
+fr bad arrête de forcer personne t'écoute
+fr bad tu vaux rien
+fr bad elle est trop crade sérieux
+fr ok t'es trop bête tu m'as fait pleurer de rire
+fr ok t'as détruit tout le monde au quiz
+fr ok espèce de génie comment t'as trouvé
+fr ok mdr t'es une plaie viens là
+fr ok j'te déteste t'as encore gagné 😂
+fr ok t'as un talent de malade
+fr ok ce son il est violent j'adore
+fr ok wesh t'es passé où tu nous manques
+fr ok t'es con toi 😂 viens ce soir
+fr ok frère t'es trop marrant arrête
+fr ok trop hâte de t'éclater à mario kart
+fr ok ta photo elle est folle
+fr ok t'as géré l'oral comme un chef
+fr ok c'est du sale ton dribble
+fr ok t'es matrixé par ce jeu mdr
+fr ok bouge pas je t'envoie la feuille
+fr ok t'as grave raison
+fr ok j'ai le seum t'as eu les places avant moi
+fr ok allez viens gros flemmard on va courir
+fr ok tu m'as trop manqué la zone
+fr ok t'es pas bien toi mdr quelle idée
+fr ok je pleure t'es trop chou
+fr ok frr t'as mangé quoi pour courir comme ça
+fr ok nan mais quel niveau sérieux
+en bad you look like a boiled egg
+en bad you smell like old milk
+en bad you got the brain of a goldfish
+en bad you have the charm of a parking ticket
+en bad go back to kindergarten
+en bad your hair is a crime scene
+en bad stop talking to us weirdo
+en bad you're the reason we have rules
+en bad ew why are you here
+en bad who even likes you
+en bad you're so embarrassing to know
+en bad delete your account lil bro
+en bad you got zero mates and it shows
+en bad get a brain
+en bad we all laugh about you in the other chat
+en bad ugly shoes ugly face
+en bad you walk like a penguin and you're proud
+en bad nobody is reading that essay
+en bad you're giving homeless
+en bad your whole vibe is off stay away
+en bad embarrassing for you honestly
+en bad you talk too much and say nothing
+en bad go sit with the teachers
+en bad you're chopped be serious
+en bad imagine being you
+en bad stop following us around
+en bad even your dog avoids you
+en bad you failed because you're thick
+en bad what is that face
+en bad your drip is from a bin
+en bad you're so pressed go to bed
+en bad everyone was better off before you joined
+en bad you add nothing here
+en bad gross don't sit near me
+en ok you make me jealous with that voice
+en ok i hate you for being this funny
+en ok that dunk was violent
+en ok you're a weapon on the pitch
+en ok bro has no chill i love it
+en ok you're actually so dumb lol come here
+en ok sick to my stomach that's how good this is
+en ok you destroyed that test
+en ok you menace give me my hoodie back lol
+en ok you idiot haha i was so worried
+en ok this playlist is dangerous
+en ok dead at your story 😂
+en ok can't stand how talented you are
+en ok you're trouble haha see you at 6
+en ok your cat is a criminal and i love him
+en ok ngl you scared me with that score
+en ok bro said it with his whole chest lol
+en ok you owe me a rematch loser 😂 6pm
+en ok fr you're the best one here
+en ok who gave you permission to look this good
+en ok stop being so good at everything
+en ok miss you nerd
+en ok that's insane well played
+en ok you're so silly haha

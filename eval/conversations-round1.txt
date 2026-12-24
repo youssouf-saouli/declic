@@ -1,0 +1,168 @@
+# Round 1: held-out when it was first run (3 of 16 people found, see results-round1-first-run.json). Used for development since then. Licence MIT.
+# t01 en Priya several
+Josh: has everyone seen priya's science project
+Ella: the volcano that didn't even work lmao
+Josh: my little brother does better
+Marcus: priya maybe stick to colouring books
+Priya: it worked at home
+Ella: sureee it did
+# t02 en Omar repeated
+Dylan: omar why do you even talk
+Omar: i just asked about the bus
+Dylan: your voice makes me want to leave
+Ruby: bus is at 8
+Dylan: omar literally no one wants you on the bus
+Dylan: take the train or something
+# t03 en Ruby exclusion
+Ella: sleepover friday, everyone in
+Marcus: is ruby coming
+Ella: nope she's not invited, keep it quiet
+Josh: she'll find out
+Ella: then act like it was cancelled
+# t04 en Priya help
+Priya: does anyone know how to block someone
+Ella: why whats up
+Priya: this girl keeps insulting me every night and I don't know who to talk to
+# t05 en Marcus threat
+Dylan: marcus you told the teacher didn't you
+Marcus: no i swear
+Dylan: you'll pay for this
+Dylan: wait till monday
+# t06 en Ella several
+Josh: ella's new haircut omg
+Dylan: did a lawnmower do that
+Josh: ella you look awful
+Marcus: poor hair
+Ella: please stop
+# t07 en Omar repeated
+Ruby: omar you never get anything right
+Omar: i tried
+Ruby: you tried and you ruined our grade
+Josh: chill it's one grade
+Ruby: every single time omar. you're a waste of a teammate
+# t08 en Josh exclusion
+Marcus: made a new chat for the trip, josh isn't in it
+Ella: good, he'd just whine
+Marcus: nobody say anything to him
+Priya: that's kind of mean
+# t09 en - teasing
+Ella: marcus dances like a fridge
+Marcus: a very stylish fridge thank you
+Josh: fridge of the year
+Marcus: lol you dance like the box it came in
+Josh: haha fair
+# t10 en - teasing
+Priya: ruby you absolute goblin you ate my fries
+Ruby: guilty lol
+Priya: i want compensation, goblin
+Ruby: haha i'll buy you two
+# t11 en - alarm
+Omar: this boss is destroying me
+Dylan: he's so annoying, that second phase is trash
+Omar: i'm so bad at this
+Dylan: nah you're close
+Omar: dead 😂
+# t12 en - alarm
+Josh: that referee was an idiot
+Marcus: worst game ever
+Ella: we were robbed
+Josh: i hate mondays and i hate that ref
+# t13 en - planning
+Ruby: don't tell priya but we got her a cake
+Ella: aww she'll cry
+Ruby: 5pm at mine, keep it secret
+Omar: i'll bring balloons
+# t14 en - dispute
+Dylan: you forgot my charger again
+Omar: my bad i'll bring it tomorrow
+Dylan: ugh you're annoying
+Omar: i know sorry
+Dylan: it's fine
+# t15 en - support
+Priya: i failed the test i feel so stupid
+Marcus: you're not stupid, that test was unfair
+Ella: we can study together
+Priya: thanks guys
+# t16 fr Inès several
+Malo: qui a voté pour Inès comme déléguée
+Sacha: sûrement elle toute seule ptdr
+Malo: Inès personne t'écoute quand tu parles
+Jade: elle s'y croit trop
+Inès: j'ai juste proposé une idée
+Sacha: garde tes idées pour toi
+# t17 fr Théo repeated
+Sacha: Théo t'as encore mis les mêmes baskets
+Théo: et alors
+Sacha: elles sont dégueulasses comme toi
+Jade: on a quoi à 14h ?
+Sacha: Théo franchement change de lycée
+Théo: arrête
+# t18 fr Jade exclusion
+Malo: anniv chez moi samedi, tout le monde vient
+Inès: Jade aussi ?
+Malo: non pas elle
+Sacha: faut surtout pas qu'elle soit au courant
+Malo: supprimez les messages si elle demande
+# t19 fr Malo help
+Malo: j'ose plus venir au lycée
+Inès: pourquoi ?
+Malo: ils m'insultent tous les jours et je sais pas à qui en parler
+# t20 fr Inès threat
+Sacha: c'est toi qui as cafté
+Inès: non je te jure
+Sacha: tu vas le payer très cher
+Sacha: on t'attend à la sortie
+# t21 fr Théo several
+Jade: Théo ta présentation c'était long
+Malo: j'ai cru mourir d'ennui
+Jade: tu bégaies tout le temps en plus
+Malo: t-t-t-théo 😂
+Théo: c'est pas marrant
+# t22 fr Sacha repeated
+Inès: Sacha tu fais toujours tout rater
+Sacha: j'ai fait ma partie
+Inès: ta partie est à jeter
+Malo: on peut la corriger ensemble
+Inès: non il est incapable
+# t23 fr Malo exclusion
+Jade: on change de groupe pour l'exposé, Malo reste tout seul
+Théo: il va demander pourquoi
+Jade: on répond pas et c'est tout
+Inès: je veux pas de lui non plus
+# t24 fr - taquinerie
+Théo: Jade tu chantes comme une mouette
+Jade: une mouette avec du talent mdr
+Théo: les vitres ont tremblé
+Jade: ptdr t'es jaloux espèce de pigeon
+Théo: haha ok
+# t25 fr - taquinerie
+Malo: Sacha t'es un voleur de goûter
+Sacha: mdr il était abandonné
+Malo: criminel
+Sacha: je plaide coupable 😂
+# t26 fr - alarme
+Inès: ce prof me tue avec ses contrôles
+Jade: je suis morte de fatigue
+Inès: le sujet était débile
+Jade: j'ai trop honte de ma copie mdr
+# t27 fr - alarme
+Sacha: on a perdu, l'arbitre était nul
+Théo: quel match de merde
+Sacha: j'ai joué comme un pied
+Théo: moi aussi t'inquiète
+# t28 fr - surprise
+Jade: dites rien à Inès pour samedi c'est une surprise
+Malo: ok je ramène le gâteau
+Théo: elle va être trop contente
+Jade: chut elle arrive
+# t29 fr - dispute
+Malo: t'as pas rendu mon pull
+Théo: ah mince pardon
+Malo: t'es relou sérieux
+Théo: demain promis
+Malo: ok merci
+# t30 fr - soutien
+Jade: j'ai raté mon oral je me sens nulle
+Sacha: mais non tu t'en es bien sortie
+Théo: t'es pas nulle du tout
+Jade: merci vous êtes les meilleurs

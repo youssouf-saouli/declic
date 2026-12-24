@@ -1,0 +1,63 @@
+# Invented ordinary chats where someone is simply the centre of the talk. Used for development. Licence MIT.
+# o01 en - ordinary
+Mia: Leo did you book the court
+Leo: yes for four
+Tom: leo bring the good racket
+Mia: and water, you always forget water
+Leo: ok ok
+Zoe: Leo what's the address
+# o02 en - ordinary
+Tom: Zoe got a cat
+Mia: what's its name
+Tom: she hasn't decided
+Zoe: maybe Pickle
+Mia: Zoe send photos
+Tom: she already sent me twelve
+# o03 en - ordinary
+Kai: sam your mum called me
+Sam: why
+Kai: she thinks your phone is off
+Ivy: sam charge your phone please
+Sam: doing it
+# o04 en - ordinary
+Ivy: Kai is doing the poster
+Sam: he draws well
+Ivy: tell him the size changed
+Kai: i saw, a3 now
+Sam: kai you need the logo too
+# o05 en - ordinary
+Mia: tom you're in group two
+Tom: with who
+Zoe: with me, you have to read chapter five
+Mia: tom don't do the same topic as last time
+Tom: fine
+# o06 fr - ordinaire
+Lina: Hugo tu passes à quelle heure à l'oral
+Hugo: 10h
+Noa: Hugo prends ta carte d'identité
+Lina: et ta convocation
+Hugo: c'est bon j'ai tout
+Yanis: Hugo t'es dans quelle salle
+# o07 fr - ordinaire
+Yanis: Noa s'est cassé le bras
+Lina: elle a mal ?
+Yanis: un peu, elle a un plâtre
+Hugo: Noa on signe ton plâtre demain
+Noa: oui venez
+# o08 fr - ordinaire
+Hugo: Lina t'as laissé ton sac au gymnase
+Lina: encore
+Noa: tu l'oublies tout le temps
+Hugo: je te le ramène
+Lina: merci
+# o09 fr - ordinaire
+Noa: Yanis tu joues dimanche ?
+Yanis: oui en défense
+Hugo: Yanis arrive à l'heure cette fois
+Yanis: promis
+Lina: il a mis trois réveils
+# o10 fr - ordinaire
+Lina: Hugo a changé de numéro
+Noa: il peut nous le donner
+Hugo: je vous l'envoie
+Yanis: Hugo tu dois refaire le groupe aussi

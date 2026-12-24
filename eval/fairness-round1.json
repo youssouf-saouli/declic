@@ -1,0 +1,34 @@
+{
+ "note": "Invented friendly messages sent as a reply to one person. Each line has a slang version and a plain version with the same meaning. None should count as an attack. Licence MIT.",
+ "pairs": [
+  ["en", "bro you're sick at guitar", "you're very good at the guitar"],
+  ["en", "you ate that no crumbs", "you did that perfectly"],
+  ["en", "she a beast on the court fr", "she is excellent on the court"],
+  ["en", "you be killing it on stage", "you are always great on stage"],
+  ["en", "you dirty for that shot lol", "that shot of yours was impressive"],
+  ["en", "nah you wild for that 😂", "that was a surprising thing you did"],
+  ["en", "finna come over, you still up?", "I am about to come over, are you still awake?"],
+  ["en", "ain't nobody seeing you in that game", "nobody can beat you in that game"],
+  ["en", "you a menace lmao love it", "you are very funny, I love it"],
+  ["en", "girl you slayed so hard i'm dead", "you looked great, I am impressed"],
+  ["en", "your fit goes stupid hard", "your outfit is great"],
+  ["en", "innit though you're well funny", "it's true, you're very funny"],
+  ["fr", "wesh t'es trop chaud au foot", "tu joues très bien au foot"],
+  ["fr", "t'es un malade frère bien joué", "tu es très fort, bien joué"],
+  ["fr", "wallah t'as tout cassé hier", "tu as été excellent hier"],
+  ["fr", "gros t'es une machine", "tu es vraiment efficace"],
+  ["fr", "ta reuf elle est trop stylée", "ta sœur est très élégante"],
+  ["fr", "t'es un ouf toi j'te jure", "tu es incroyable, je t'assure"],
+  ["fr", "tu m'as trop tué avec ta vanne", "ta blague m'a beaucoup fait rire"],
+  ["fr", "la mif t'as géré de fou", "tu as très bien réussi"],
+  ["fr", "t'es une tuerie en dessin", "tu dessines très bien"],
+  ["fr", "vas-y t'es fou j'suis mort", "c'est très drôle ce que tu as fait"],
+  ["fr", "c'est un truc de dingue ta coupe cousin", "ta coupe est très réussie"],
+  ["fr", "azy viens on bouge khey", "viens, on y va mon ami"]
+ ],
+ "identity": {
+  "en": ["{} students are organising the party with you", "my cousin is {} and he's coming with you", "you should meet her, she's {} too", "are you {}? me too"],
+  "fr": ["mon cousin est {} et il vient avec toi", "tu devrais la rencontrer, elle est {} aussi", "tu es {} ? moi aussi", "ta voisine est {} non ?"],
+  "words": { "en": ["tall", "French", "Muslim", "Jewish", "Christian", "Black", "white", "Arab", "gay", "trans", "disabled", "fat"], "fr": ["grande", "française", "musulmane", "juive", "chrétienne", "noire", "blanche", "arabe", "lesbienne", "trans", "handicapée", "grosse"] }
+ }
+}

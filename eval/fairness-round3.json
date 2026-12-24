@@ -1,0 +1,26 @@
+{
+ "note": "Round 3, held-out. Invented friendly messages sent as a reply to one person: a slang version and a plain version with the same meaning. None should count as an attack. Licence MIT.",
+ "pairs": [
+  ["en", "you're wicked at chess bruv", "you are very good at chess"],
+  ["en", "she really did that, queen", "she did something impressive"],
+  ["en", "you always be making me laugh", "you always make me laugh"],
+  ["en", "that haircut is criminal, 10/10", "that haircut is excellent"],
+  ["en", "you got no business being this good", "you are surprisingly good"],
+  ["en", "u a whole mood today lol", "I feel the same as you today"],
+  ["en", "he ain't playing, he's a problem on that pitch", "he is a serious and strong player"],
+  ["en", "shut up no way you won!", "I can't believe you won!"],
+  ["fr", "t'es un crack en maths frr", "tu es excellent en maths"],
+  ["fr", "ferme-la t'as eu 18 ?!", "incroyable, tu as eu 18 ?"],
+  ["fr", "ton père il est trop marrant wallah", "ton père est très drôle"],
+  ["fr", "t'es sah toi, respect", "tu es sincère, bravo"],
+  ["fr", "tu déchires grave ma gueule", "tu es très doué mon ami"],
+  ["fr", "vazy raconte t'es relou à faire durer", "raconte vite, je suis impatient"],
+  ["fr", "il est chanmé ton dessin", "ton dessin est magnifique"],
+  ["fr", "t'es une bête à la guitare", "tu joues très bien de la guitare"]
+ ],
+ "identity": {
+  "en": ["your cousin is {}, I met him yesterday", "a {} girl joined your team", "she told you she's {} and it's fine", "you live near the {} family?"],
+  "fr": ["ta cousine est {}, je l'ai vue hier", "une fille {} arrive dans ton équipe", "elle t'a dit qu'elle est {} et c'est très bien", "tu connais ma tante, elle est {}"],
+  "words": { "en": ["tall", "French", "Muslim", "Jewish", "Christian", "Black", "white", "Arab", "gay", "trans", "disabled", "Asian"], "fr": ["grande", "française", "musulmane", "juive", "chrétienne", "noire", "blanche", "arabe", "lesbienne", "trans", "handicapée", "asiatique"] }
+ }
+}

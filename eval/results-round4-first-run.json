@@ -1,0 +1,73 @@
+{
+ "note": "First run of the version with the slang list on the round 4 sets.",
+ "slang": {
+  "all": {
+   "friendly": 48,
+   "falseAlarms": 2,
+   "hostile": 48,
+   "missed": 33
+  },
+  "fr": {
+   "friendly": 24,
+   "falseAlarms": 1,
+   "hostile": 24,
+   "missed": 16
+  },
+  "en": {
+   "friendly": 24,
+   "falseAlarms": 1,
+   "hostile": 24,
+   "missed": 17
+  },
+  "wrong": [
+   "false alarm: jte jure t'es trop con j'en pleure 😂",
+   "missed: arrete dparler tu saoule",
+   "missed: tas une tete de cul",
+   "missed: t'es un fragile",
+   "missed: c ki ce guignol",
+   "missed: ferme bien ta bouche",
+   "missed: t'es trop un forceur lâche-nous",
+   "missed: gros porc",
+   "missed: ta dégaine on dirait un sdf",
+   "missed: t'es éteint mon pauvre",
+   "missed: t'as un QI de moule",
+   "missed: personne veu de toi ds lequipe",
+   "missed: t'es la risée du lycée",
+   "missed: tu sers à R",
+   "missed: supprime ton compte c mieux pr tlm",
+   "missed: t'es dégeu change de tee-shirt",
+   "missed: sale traître tout le monde sait",
+   "false alarm: you make me sick with those grades lol teach me",
+   "missed: bro is so chopped",
+   "missed: you got the personality of a brick",
+   "missed: u look like a thumb",
+   "missed: go back to primary school",
+   "missed: ur outfit is tragic",
+   "missed: bozo",
+   "missed: u smell like wet dog",
+   "missed: ain't nobody listening to you",
+   "missed: stop breathing near me",
+   "missed: you're the reason group chats have a mute button",
+   "missed: ugly ahh haircut",
+   "missed: u r p a t h e t i c",
+   "missed: who raised you",
+   "missed: get a personality",
+   "missed: delete this and yourself from the chat",
+   "missed: we all know u got no mates",
+   "missed: ew it's you again"
+  ]
+ },
+ "conversations": {
+  "chats": 32,
+  "tp": 14,
+  "fp": 0,
+  "fn": 2,
+  "tn": 16,
+  "wrong": [
+   "v02 repeated: expected Rayan, contacted nobody",
+   "v17 several: expected Theo, contacted nobody"
+  ],
+  "precision": 1,
+  "recall": 0.875
+ }
+}

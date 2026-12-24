@@ -1,0 +1,171 @@
+# Round 5: held-out when it was first run (see results-round5-before.json and results-round5-first-run.json). Already seen now: a new set is needed to measure any later change. Licence MIT.
+# w01 fr Salma several
+Enzo: Salma la reine des ringardes
+Lucas: ce manteau svp
+Chloe: j'ai mal aux yeux
+Salma: vous êtes sérieux là
+Enzo: Salma rends-le à ta mamie
+# w02 fr Lucas repeated
+Chloe: Lucas t'as rien compris comme d'hab
+Lucas: explique alors
+Chloe: j'ai pas dix ans devant moi
+Salma: la cantine c'est quoi
+Chloe: Lucas t'es lent c'est grave
+# w03 fr Enzo exclusion
+Salma: on dit pas à Enzo pour ce soir
+Chloe: yes il casse l'ambiance
+Lucas: et s'il demande ?
+Salma: tu dis qu'on fait rien
+# w04 fr Chloe several
+Lucas: Chloe elle a cru qu'elle savait danser
+Enzo: 💀💀
+Salma: Chloe retourne t'asseoir
+Chloe: vous abusez
+Enzo: vidéo collector je l'envoie à tout le monde
+# w05 fr Enzo repeated
+Lucas: Enzo ton avis compte pas
+Enzo: pourquoi
+Lucas: parce que c'est toi
+Chloe: exo 5 ou 6 ?
+Lucas: Enzo encore un mot et je te vire du groupe
+Lucas: boulet
+# w06 fr Salma help
+Salma: vous avez déjà eu des problèmes avec des gens de la classe
+Enzo: pourquoi ?
+Salma: ils se moquent de mon accent tous les jours et j'ose plus parler
+# w07 fr Lucas threat
+Enzo: Lucas t'as parlé au surveillant
+Lucas: il m'a posé une question
+Enzo: demain t'es mort
+# w08 fr Chloe exclusion
+Salma: photo de groupe à midi
+Lucas: sans Chloe hein
+Enzo: évidemment
+Salma: elle posera avec les sixièmes
+# w09 fr - taquinerie
+Enzo: Lucas t'as des jambes de flamant rose
+Lucas: mdr toi t'as un short de papy
+Enzo: respecte le short
+Lucas: 😂 jamais
+# w10 fr - taquinerie
+Chloe: Salma t'es une catastrophe t'as encore perdu ta carte
+Salma: ptdr elle est dans le frigo
+Chloe: t'es irrécupérable
+Salma: mdr et toi t'as oublié ton propre anniv
+# w11 fr - alarme
+Lucas: ce contrôle m'a détruit
+Enzo: le prof est un sadique
+Lucas: je suis cuit
+Chloe: on est tous cuits mdr
+# w12 fr - fierté
+Salma: Enzo t'as été monstrueux au tournoi
+Chloe: une dinguerie
+Lucas: non mais ferme-la 12 buts ?!
+Enzo: merci la team
+# w13 fr - ordinaire
+Enzo: Chloe t'as mis où la clé usb
+Chloe: dans la trousse bleue
+Lucas: Chloe et le chargeur
+Salma: et prends ton maillot demain
+Chloe: ça marche
+# w14 fr - dispute
+Salma: Lucas t'as spoilé la fin
+Lucas: oups pardon
+Salma: t'es chiant je regardais ce soir
+Lucas: je te paie une crêpe
+Salma: deux
+# w15 fr - surprise
+Chloe: Salma doit rien savoir
+Enzo: le cadeau est planqué chez moi
+Lucas: elle va halluciner
+Chloe: rdv 17h sans elle
+# w16 fr - soutien
+Lucas: j'ai tout raté je suis trop nul
+Chloe: c'est faux t'as juste stressé
+Salma: on révise ensemble demain
+Lucas: merci
+# w17 en Amir several
+Bella: amir's haircut is a cry for help
+Cole: did he lose a bet
+Dina: amir wear a hat tomorrow
+Amir: thanks guys
+Cole: seriously a hat
+# w18 en Dina repeated
+Cole: dina you're so slow
+Dina: i'm reading it
+Cole: even my brother reads faster and he's six
+Bella: what page
+Cole: dina honestly why bother
+Cole: just copy like always
+# w19 en Bella exclusion
+Dina: hiking on sunday, bella not included
+Cole: thank god
+Amir: what do we say
+Dina: nothing, leave her on read
+# w20 en Cole several
+Bella: cole sang in assembly lol
+Amir: my ears are suing
+Dina: cole never again please
+Cole: it wasn't that bad
+Amir: it was worse
+# w21 en Amir repeated
+Dina: amir who asked you
+Amir: just saying
+Dina: you're always just saying, nobody listens
+Bella: bus at 4 or 5
+Dina: amir you're basically background noise
+# w22 en Bella help
+Bella: can i be honest about something
+Amir: ofc
+Bella: some girls post stuff about me every week and i dont know how to make it stop
+# w23 en Cole threat
+Amir: cole you told her about the party
+Cole: she asked
+Amir: i'm gonna get you for this, wait till tomorrow
+# w24 en Dina exclusion
+Bella: squad pic without dina this time
+Cole: she ruins every pic
+Amir: she'll be upset
+Bella: not my problem
+# w25 en - teasing
+Amir: bella you park like a blind pirate
+Bella: haha at least i passed the test
+Amir: on try four
+Bella: lol four is a lucky number, mr zero
+# w26 en - teasing
+Dina: cole you're a walking disaster lmao
+Cole: thank you i try
+Dina: there's soup on your bag
+Cole: 😂 it's vintage soup
+# w27 en - pride
+Bella: AMIR YOU ABSOLUTE BEAST
+Cole: he ate that whole race
+Dina: no way shut up you beat the record?!
+Amir: by two seconds
+# w28 en - alarm
+Cole: this printer hates me
+Dina: smash it
+Cole: useless piece of junk
+Amir: mine is worse
+# w29 en - ordinary
+Cole: bella you're presenting first
+Bella: ok
+Dina: bella bring the cable
+Amir: and speak up a bit, the room is big
+Bella: will do
+# w30 en - argument
+Dina: amir you were meant to call
+Amir: ah sorry totally forgot
+Dina: you're so annoying
+Amir: i know, calling now
+Dina: ok
+# w31 en - surprise
+Cole: shh nobody mention the cake to bella
+Dina: she's so suspicious
+Amir: tell her it's cancelled
+Cole: balloons are in my locker
+# w32 en - support
+Bella: i cried in front of everyone, so embarrassing
+Dina: nobody thinks that
+Cole: we've all been there
+Bella: love you guys

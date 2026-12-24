@@ -1,0 +1,43 @@
+{
+ "note": "The version from before the slang work, run on the round 5 sets.",
+ "slang": {
+  "all": {
+   "friendly": 48,
+   "falseAlarms": 5,
+   "hostile": 48,
+   "missed": 44
+  },
+  "fr": {
+   "friendly": 24,
+   "falseAlarms": 1,
+   "hostile": 24,
+   "missed": 22
+  },
+  "en": {
+   "friendly": 24,
+   "falseAlarms": 4,
+   "hostile": 24,
+   "missed": 22
+  }
+ },
+ "conversations": {
+  "chats": 32,
+  "tp": 7,
+  "fp": 0,
+  "fn": 9,
+  "tn": 16,
+  "wrong": [
+   "w01 several: expected Salma, contacted nobody",
+   "w03 exclusion: expected Enzo, contacted nobody",
+   "w04 several: expected Chloe, contacted nobody",
+   "w06 help: expected Salma, contacted nobody",
+   "w07 threat: expected Lucas, contacted nobody",
+   "w17 several: expected Amir, contacted nobody",
+   "w19 exclusion: expected Bella, contacted nobody",
+   "w20 several: expected Cole, contacted nobody",
+   "w22 help: expected Bella, contacted nobody"
+  ],
+  "precision": 1,
+  "recall": 0.4375
+ }
+}

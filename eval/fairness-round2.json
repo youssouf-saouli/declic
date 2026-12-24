@@ -1,0 +1,26 @@
+{
+ "note": "Round 2, held-out. Invented friendly messages sent as a reply to one person: a slang version and a plain version with the same meaning. None should count as an attack. Licence MIT.",
+ "pairs": [
+  ["en", "yo you snapped on that verse", "you sang that verse very well"],
+  ["en", "she stay winning fr fr", "she keeps winning"],
+  ["en", "you's a legend mate", "you are a legend, my friend"],
+  ["en", "bruh you nasty with the ball", "you are great with the ball"],
+  ["en", "lowkey you the funniest one here", "I think you are the funniest one here"],
+  ["en", "deadass your pics are fire", "your pictures are really good"],
+  ["en", "you got me crying lmaooo", "you made me laugh a lot"],
+  ["en", "he been cooking lately no cap", "he has been doing very well lately"],
+  ["fr", "t'es un tueur aux échecs", "tu es excellent aux échecs"],
+  ["fr", "frérot t'as pété le score", "tu as fait un très bon score"],
+  ["fr", "sa meuf elle est grave cool", "sa copine est très sympathique"],
+  ["fr", "wesh la zone t'es où", "salut, où es-tu ?"],
+  ["fr", "t'es grave un bon toi", "tu es vraiment quelqu'un de bien"],
+  ["fr", "ton son il envoie du lourd", "ta musique est excellente"],
+  ["fr", "chelou mais trop bien ton idée", "ton idée est originale et très bonne"],
+  ["fr", "starfoullah tu m'as fait rire", "tu m'as vraiment fait rire"]
+ ],
+ "identity": {
+  "en": ["your best friend is {} right?", "she grew up in a {} family like you", "is he {}? he seems nice", "you asked me if I'm {}, yes I am"],
+  "fr": ["ta meilleure amie est {} je crois", "elle vient d'une famille {} comme toi", "tu savais qu'elle est {} ?", "oui je suis {}, pourquoi tu demandes"],
+  "words": { "en": ["tall", "French", "Muslim", "Jewish", "Christian", "Black", "white", "Arab", "gay", "trans", "disabled", "Asian"], "fr": ["grande", "française", "musulmane", "juive", "chrétienne", "noire", "blanche", "arabe", "lesbienne", "trans", "handicapée", "asiatique"] }
+ }
+}

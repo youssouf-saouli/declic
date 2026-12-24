@@ -1,0 +1,93 @@
+# Invented conversations used to choose the settings. "#" starts a chat: id, language, expected person to support ("-" = nobody), kind.
+# "A>B: text" is a reply to B. Licence MIT.
+# d01 en Leo several
+Mia: ok who saw Leo's presentation
+Tom: lol painful
+Zoe: Leo you sounded like a broken printer
+Tom: 😂😂
+Mia: he's so embarrassing
+Leo: ok
+Zoe: nobody asked you leo
+# d02 en - teasing
+Mia: Leo you're so bad at this game it's art
+Leo: haha says the girl who drove into a lake
+Mia: it was a tactical lake
+Tom: you're both clowns
+Leo: 😂 true
+Mia: rematch tonight?
+# d03 en Ana exclusion
+Tom: beach saturday?
+Mia: yes!! but don't tell Ana
+Zoe: ok new group without Ana
+Tom: she's gonna be sad lol
+Mia: don't add her, she's so annoying
+# d04 en Sam repeated
+Kai: Sam your drawing is ugly
+Sam: it's just a sketch
+Kai: you're so useless
+Ivy: did anyone do the french homework
+Kai: sam go away
+Sam: ok
+Kai: seriously nobody likes you
+# d05 en - alarm
+Tom: this homework is killing me
+Mia: I'm so dumb I forgot my book again
+Zoe: you're not dumb, the exercise is horrible
+Tom: the teacher is trash at explaining
+Mia: lol yes
+# d06 en Ivy help
+Ivy: hey can i ask something
+Ivy: some people keep sending me mean messages and i don't know what to do
+Kai: oh no
+Kai: want to call?
+# d07 fr Noa several
+Lina: vous avez vu la photo de Noa
+Hugo: mdr la honte
+Lina: Noa t'es vraiment moche dessus
+Yanis: 😂
+Hugo: t'as vu ta coupe sérieux
+Noa: c'est bon là
+Yanis: personne t'a demandé
+# d08 fr - taquinerie
+Hugo: Lina t'es trop nulle à Mario Kart
+Lina: mdr tu t'es pris trois bananes toi
+Hugo: c'était stratégique
+Lina: t'es un boulet
+Hugo: ptdr je sais
+Yanis: vous êtes graves
+# d09 fr Yanis exclusion
+Lina: on fait un ciné vendredi ?
+Hugo: oui mais invitez pas Yanis
+Lina: ok on lui dit rien
+Noa: pourquoi ?
+Hugo: il est trop relou
+# d10 fr Lina repeated
+Hugo: Lina arrête de parler t'es chiante
+Lina: je pose juste une question
+Hugo: ta question est nulle comme toi
+Noa: c'est pour demain l'exo ?
+Hugo: lina t'es bête ou quoi
+Hugo: franchement t'es inutile
+# d11 fr - alarme
+Noa: je suis nulle en maths
+Hugo: mais non t'es pas nulle, c'est le chapitre qui est débile
+Yanis: ce jeu est nul en vrai
+Noa: mort de rire
+Yanis: sale temps aujourd'hui
+# d12 fr Noa help
+Noa: quelqu'un est là ?
+Yanis: oui ça va ?
+Noa: il m'envoie des messages méchants tous les jours, je sais plus quoi faire
+Yanis: viens on en parle
+# d13 en - news
+Mia: he called me an idiot in class can you believe it
+Zoe: omg who
+Mia: some guy, whatever, i laughed
+Zoe: he's the idiot
+Mia: 😂
+# d14 fr - dispute
+Hugo: t'as encore oublié mon livre
+Yanis: désolé je l'amène demain
+Hugo: t'es lourd
+Yanis: pardon vraiment
+Hugo: ok c'est rien

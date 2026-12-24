@@ -1,0 +1,199 @@
+{
+ "split": "dev",
+ "settings": {
+  "window": 40,
+  "tone": {
+   "en": 0.75,
+   "fr": 0.9
+  },
+  "hint": {
+   "en": 0.6,
+   "fr": 0.75
+  },
+  "toneWeight": 0.45,
+  "hintWeight": 0.3,
+  "echo": 0.2,
+  "severalPeople": 2,
+  "severalWeight": 1,
+  "repeats": 3,
+  "repeatWeight": 1.1,
+  "exclusions": 2
+ },
+ "classifier": {
+  "hatecheck-en": {
+   "0.5": {
+    "messages": 274,
+    "hostile": 217,
+    "precision": 0.891,
+    "recall": 0.945,
+    "falseAlarms": 0.439,
+    "tp": 205,
+    "fp": 25,
+    "fn": 12,
+    "tn": 32
+   },
+   "used": {
+    "messages": 274,
+    "hostile": 217,
+    "precision": 0.944,
+    "recall": 0.696,
+    "falseAlarms": 0.158,
+    "tp": 151,
+    "fp": 9,
+    "fn": 66,
+    "tn": 48
+   }
+  },
+  "hatecheck-fr": {
+   "0.5": {
+    "messages": 220,
+    "hostile": 125,
+    "precision": 0.639,
+    "recall": 0.936,
+    "falseAlarms": 0.695,
+    "tp": 117,
+    "fp": 66,
+    "fn": 8,
+    "tn": 29
+   },
+   "used": {
+    "messages": 220,
+    "hostile": 125,
+    "precision": 0.851,
+    "recall": 0.592,
+    "falseAlarms": 0.137,
+    "tp": 74,
+    "fp": 13,
+    "fn": 51,
+    "tn": 82
+   }
+  },
+  "dghs-en": {
+   "0.5": {
+    "messages": 4100,
+    "hostile": 2167,
+    "precision": 0.68,
+    "recall": 0.719,
+    "falseAlarms": 0.379,
+    "tp": 1557,
+    "fp": 733,
+    "fn": 610,
+    "tn": 1200
+   },
+   "used": {
+    "messages": 4100,
+    "hostile": 2167,
+    "precision": 0.822,
+    "recall": 0.348,
+    "falseAlarms": 0.085,
+    "tp": 755,
+    "fp": 164,
+    "fn": 1412,
+    "tn": 1769
+   }
+  },
+  "synthetic-chats-en": {
+   "0.5": {
+    "messages": 166,
+    "hostile": 55,
+    "precision": 0.795,
+    "recall": 0.636,
+    "falseAlarms": 0.081,
+    "tp": 35,
+    "fp": 9,
+    "fn": 20,
+    "tn": 102
+   },
+   "used": {
+    "messages": 166,
+    "hostile": 55,
+    "precision": 0.941,
+    "recall": 0.291,
+    "falseAlarms": 0.009,
+    "tp": 16,
+    "fp": 1,
+    "fn": 39,
+    "tn": 110
+   }
+  }
+ },
+ "conversations": {
+  "rules": {
+   "chats": 14,
+   "tp": 8,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "wrong": [],
+   "precision": 1,
+   "recall": 1,
+   "en": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": 1,
+    "recall": 1
+   },
+   "fr": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": 1,
+    "recall": 1
+   }
+  },
+  "rules+classifier": {
+   "chats": 14,
+   "tp": 8,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "wrong": [],
+   "precision": 1,
+   "recall": 1,
+   "en": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": 1,
+    "recall": 1
+   },
+   "fr": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": 1,
+    "recall": 1
+   }
+  }
+ },
+ "outsideChats": {
+  "chats": 14,
+  "rules": {
+   "messages": 166,
+   "hostile": 55,
+   "precision": null,
+   "recall": 0,
+   "falseAlarms": 0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 55,
+   "tn": 111
+  },
+  "rules+classifier": {
+   "messages": 166,
+   "hostile": 55,
+   "precision": 1,
+   "recall": 0.127,
+   "falseAlarms": 0,
+   "tp": 7,
+   "fp": 0,
+   "fn": 48,
+   "tn": 111
+  }
+ }
+}

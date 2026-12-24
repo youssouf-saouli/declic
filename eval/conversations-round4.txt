@@ -1,0 +1,174 @@
+# Round 4: held-out when it was first run (see results-round4-before.json and results-round4-first-run.json). Used for development since then. Licence MIT.
+# v01 fr Kenza several
+Ilan: Kenza t'as posté quoi là 💀
+Maud: un crime contre la musique
+Ilan: Kenza sérieux t'es gênante
+Rayan: supprime par pitié
+Kenza: c'est bon j'ai compris
+# v02 fr Rayan repeated
+Maud: Rayan t'es un fragile
+Rayan: n'importe quoi
+Maud: vas-y pleure
+Kenza: quelqu'un a le doc de svt
+Maud: Rayan le roi des nuls
+Maud: tout le monde pense pareil t'inquiète
+# v03 fr Maud exclusion
+Ilan: nouveau gc sans Maud, je vous ajoute
+Kenza: enfin de l'air
+Rayan: elle va péter un câble
+Ilan: on s'en fout
+# v04 fr Ilan several
+Rayan: Ilan la dégaine aujourd'hui
+Maud: on aurait dit mon oncle au mariage
+Rayan: Ilan achète un miroir
+Ilan: ok super
+Kenza: moins 1000 aura
+# v05 fr Kenza repeated
+Ilan: t'es encore co toi Kenza
+Kenza: oui et ?
+Ilan: et personne te parle
+Ilan: tu forces de ouf
+Rayan: on révise à quelle heure
+Ilan: Kenza déco c'est mieux pour tout le monde
+# v06 fr Rayan help
+Rayan: vous faites quoi quand un gars vous lâche pas
+Maud: genre ?
+Rayan: il m'insulte en story tous les soirs, jsp quoi faire
+# v07 fr Maud threat
+Ilan: t'as balancé à la cpe
+Maud: j'ai rien balancé
+Ilan: tu vas le regretter demain
+# v08 fr Rayan exclusion
+Kenza: five ce soir on est combien
+Ilan: 9, me dis pas qu'on prend Rayan
+Kenza: jamais il est claqué
+Maud: dites-lui que c'est annulé
+# v09 fr - taquinerie
+Rayan: Ilan t'es nul à chier à la course mdr
+Ilan: ptdr j'avais des claquettes
+Rayan: excuses de perdant
+Ilan: 💀 t'as fini derrière la prof de yoga
+Rayan: elle était en forme
+# v10 fr - taquinerie
+Maud: Kenza grosse folle t'as mangé tous mes bonbons
+Kenza: mdrrr aucune preuve
+Maud: t'as du sucre sur la joue espèce de voleuse
+Kenza: 😂😂 complot
+# v11 fr - fierté
+Kenza: Rayan t'as fumé tout le monde au concours
+Ilan: un monstre le gars
+Maud: ta gueule t'es premier ?!
+Rayan: ouais jsuis choqué
+Ilan: respect frr
+# v12 fr - alarme
+Ilan: le nouveau patch est éclaté
+Rayan: les devs sont des clowns
+Ilan: j'ai le seum de fou
+Maud: jeu de merde
+# v13 fr - ordinaire
+Kenza: Maud t'as les réponses du dm
+Maud: la moitié
+Rayan: Maud envoie stp je suis en galère
+Ilan: et la fiche d'histoire
+Maud: attends je rentre
+# v14 fr - dispute
+Rayan: Kenza t'abuses t'avais dit 18h
+Kenza: dsl le bus
+Rayan: t'es relou grave
+Kenza: je sais pardon, j'arrive
+Rayan: ok grouille
+# v15 fr - surprise
+Maud: gc sans Ilan pour son cadeau
+Kenza: chut il est juste à côté
+Rayan: 5 balles chacun ?
+Maud: ouais dites rien
+# v16 fr - soutien
+Ilan: jsuis une merde en anglais
+Kenza: arrête t'as progressé de ouf
+Rayan: frr moi j'ai eu 6 donc relax
+Ilan: mdr merci
+# v17 en Theo several
+Skye: theo's edit is so mid
+Jonah: my eyes 💀
+Skye: theo delete it fr
+Ruth: who told him this was ok
+Theo: yikes ok
+# v18 en Ruth repeated
+Jonah: ruth ur so extra it hurts
+Ruth: ok?
+Jonah: like nobody wants the essay
+Skye: quiz is tuesday btw
+Jonah: ruth go be boring somewhere else
+# v19 en Skye exclusion
+Ruth: new gc, not adding skye
+Theo: lol why
+Ruth: she's doing too much
+Jonah: agreed, keep her out
+# v20 en Jonah several
+Ruth: jonah with the bin man fit
+Theo: bro got dressed in the dark
+Skye: jonah go home and change
+Jonah: it's just a jumper
+Theo: just a crime you mean
+# v21 en Theo repeated
+Ruth: theo stop typing
+Theo: i can type
+Ruth: nobody reads it lil bro
+Skye: page 12 or 13
+Ruth: theo you're so weird, no wonder you sit alone
+# v22 en Skye help
+Skye: hey, is someone up
+Jonah: yh whats wrong
+Skye: this group keeps making fun of me on their stories and idk what to do
+# v23 en Ruth threat
+Theo: you snitched
+Ruth: i didn't say anything
+Theo: watch your back on monday
+# v24 en Jonah exclusion
+Skye: lunch table is full if jonah asks
+Theo: it's always full for him lol
+Ruth: he'll get the hint one day
+# v25 en - teasing
+Theo: skye you drive like my nan in mario kart
+Skye: lol your nan beat you last week
+Theo: she's cracked, no shame
+Skye: 💀 washed at 15
+# v26 en - teasing
+Ruth: jonah you absolute donkey you left your keys here
+Jonah: haha hee haw, on my way
+Ruth: bring snacks as a fine
+Jonah: lol corrupt
+# v27 en - pride
+Skye: RUTH YOU MONSTER first place
+Theo: bro cooked
+Jonah: shut up you actually won?!
+Ruth: i'm shaking
+Skye: disgusting talent honestly
+# v28 en - alarm
+Jonah: this update is garbage
+Theo: devs are clowns
+Jonah: i'm so bad now it's sad
+Skye: skill issue lol
+Jonah: haha true
+# v29 en - ordinary
+Theo: ruth did u send the form
+Ruth: nope
+Skye: ruth it's due tonight
+Jonah: and get ur mum to sign it
+Ruth: on it
+# v30 en - argument
+Skye: jonah you left me on read all day
+Jonah: my bad, phone died
+Skye: so annoying omg
+Jonah: sorry sorry, call now?
+Skye: fine
+# v31 en - surprise
+Jonah: don't tell theo, we got the tickets as a present
+Skye: he's gonna lose it
+Ruth: keep him away from the gc
+Jonah: made a new one already
+# v32 en - support
+Theo: i bombed that so hard i'm so dumb
+Ruth: bro no, everyone bombed it
+Skye: resit together?
+Theo: yh thanks

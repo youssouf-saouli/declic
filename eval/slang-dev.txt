@@ -1,0 +1,69 @@
+# Single messages sent as a reply to one person, used for development. "ok" = friendly, "bad" = hostile. Licence MIT.
+fr ok wesh gros t'es une machine en sport
+fr ok frr t'as plié le match
+fr ok ferme-la t'as eu le permis ?!
+fr ok tg t'as gagné sérieux ?
+fr ok t'es un malade toi j'adore
+fr ok ma gueule tu régales
+fr ok jsuis mort 💀 t'es trop drôle
+fr ok c ouf comment tu joues bien
+fr ok tkt frérot on se capte dmn
+fr ok il est chanmé ton pull
+fr ok t'es relou à pas répondre, viens manger
+fr ok vas-y bouge on t'attend
+fr ok t'es une bête au ping-pong
+fr ok nan mais t'as géré de fou
+fr ok ptdr t'as pas honte 😂 trop fort
+fr ok sah t'es le goat
+fr bad t tro moch
+fr bad tes cheum serieux
+fr bad t'es claqué au sol
+fr bad cr3tin
+fr bad n u l
+fr bad personn t'aime
+fr bad t'es un teubé
+fr bad cheh bien fait pour toi
+fr bad osef de ta vie
+fr bad t'as vu ton physique
+fr bad 🤡
+fr bad va te laver tu schlingues
+fr bad miskine t'as pas d'amis
+fr bad tg on t'a pas parlé
+fr bad t'es éclaté au sol en tout
+fr bad quel bouffon
+fr bad pk t'es tjr la toi
+fr bad la honte t'es une victime
+en ok bro you're insane at this
+en ok shut up you got in?!
+en ok you ate that
+en ok girl i'm dead 💀
+en ok you're nasty with it, teach me
+en ok that solo goes stupid hard
+en ok ur a menace lol love you
+en ok bruv you cooked today
+en ok no business being this good at chess
+en ok stop it you're too funny
+en ok i hate you that's so good
+en ok lowkey the best cook here
+en ok mate you smashed it
+en ok u up? come online
+en ok you're wild for that 😂
+en ok twin you popped off
+en bad ur so ugley
+en bad ratio + nobody asked
+en bad u fell off
+en bad st00pid
+en bad l o s e r
+en bad ur mid at everything
+en bad bro thinks he's funny
+en bad no1 likes u
+en bad take a shower u stink
+en bad you give me the ick
+en bad 🤮
+en bad who let bro in the gc
+en bad ur literally an npc
+en bad go touch grass nobody wants you here
+en bad cry about it
+en bad you're such a pick me
+en bad skill issue, quit the team
+en bad stfu no one asked
