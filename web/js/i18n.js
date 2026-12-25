@@ -18,6 +18,6 @@ async function setLang(next) {
 }
 export function startLang() {
   document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
-  let saved; try { saved = localStorage.getItem("lang"); } catch { /* private mode */ }
+  let saved; try { saved = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang"); } catch { /* private mode */ }
   return setLang(["en", "fr"].includes(saved) ? saved : (navigator.language || "fr").startsWith("en") ? "en" : "fr");
 }
